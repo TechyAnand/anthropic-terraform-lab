@@ -1,0 +1,29 @@
+
+# Terraform working directory
+.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Variable files containing credentials or local values
+*.tfvars
+!terraform.tfvars.example
+*.tfvars.json
+
+# Terraform plans
+*.tfplan
+plan.out
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Sensitive files
+.env
+*.pem
+*.key
